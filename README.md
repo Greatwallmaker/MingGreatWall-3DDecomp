@@ -41,4 +41,14 @@ python demo.py
 
 ## Citation
 
-If you find this code or dataset useful, please cite our manuscript (BibTeX will be updated with DOI upon publication).
+If you find this code or dataset useful, please cite our manuscript:
+
+```bibtex
+@article{liu2026greatwall3ddecomp,
+  title={Physics-Guided Three-Component UAV-LiDAR Decomposition for Large-Scale 3D Degradation Diagnosis of the Ming Great Wall},
+  author={Liu, Tiancheng and Fan, Wenlei and Hu, Qingwu and Zheng, Daoyuan},
+  journal={IEEE Transactions on Geoscience and Remote Sensing},
+  year={2026},
+  note={Under Review}
+}
+```
