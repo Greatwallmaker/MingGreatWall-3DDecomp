@@ -1,9 +1,9 @@
 # Physics-Guided Three-Component UAV-LiDAR Decomposition for Large-Scale 3D Degradation Diagnosis of the Ming Great Wall
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Under%20Review%20(IEEE%20TGRS)-orange.svg)]()
+[![Status](https://img.shields.io/badge/Status-Under%20Review%20(IEEE%20JSTARS)-orange.svg)]()
 
-Official code and dataset repository accompanying our *IEEE Transactions on Geoscience and Remote Sensing* (IEEE TGRS) manuscript.
+Official code and dataset repository accompanying our *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* (IEEE JSTARS) manuscript.
 
 ![Overview](assets/fig2_overview.png)
 
@@ -45,7 +45,7 @@ If you find this code or dataset useful, please cite our manuscript:
 @article{liu2026greatwall3ddecomp,
   title={Physics-Guided Three-Component UAV-LiDAR Decomposition for Large-Scale 3D Degradation Diagnosis of the Ming Great Wall},
   author={Liu, Tiancheng and Fan, Wenlei and Hu, Qingwu and Zheng, Daoyuan},
-  journal={IEEE Transactions on Geoscience and Remote Sensing},
+  journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
   year={2026},
   note={Under Review}
 }
